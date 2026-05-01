@@ -1,0 +1,55 @@
+.features {
+  display: flex;
+  align-items: flex-start;
+  padding: 2rem 0 3rem;
+  width: 100%;
+  gap: 1.5rem;
+}
+
+.featureCard {
+  flex: 1;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1.5rem;
+  background: var(--ifm-background-surface-color);
+  transition: border-color 0.15s ease;
+}
+
+.featureCard:hover {
+  border-color: var(--text-muted);
+}
+
+.featureCard a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.featureFilename {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.featureDesc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.featureLink {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 1rem;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+  }
+}

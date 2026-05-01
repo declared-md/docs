@@ -1,0 +1,102 @@
+.hero {
+  padding: 4rem 0 2rem;
+  background: var(--ifm-background-color);
+  border-bottom: 1px solid var(--border);
+}
+
+.heroInner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.heroTitle {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 3rem;
+  font-weight: 400;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.heroTagline {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 560px;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.heroCta {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.ctaPrimary {
+  display: inline-block;
+  padding: 0.6rem 1.25rem;
+  border: 1px solid var(--text);
+  border-radius: 4px;
+  color: var(--text);
+  background: transparent;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.ctaPrimary:hover {
+  opacity: 0.75;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.ctaSecondary {
+  display: inline-block;
+  padding: 0.6rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text-muted);
+  background: var(--ifm-background-surface-color);
+  font-size: 0.875rem;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.ctaSecondary:hover {
+  opacity: 0.75;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.philosophy {
+  padding: 2rem 0 3rem;
+  border-top: 1px solid var(--border);
+  margin-top: 1rem;
+}
+
+.philosophy blockquote {
+  border-left: 2px solid var(--border);
+  padding-left: 1rem;
+  margin: 0 0 1rem 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.philosophy blockquote p {
+  margin: 0;
+}
+
+.philosophy > p {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  max-width: 560px;
+  line-height: 1.7;
+}
